@@ -1,22 +1,22 @@
 cask "rspc@beta" do
-  version "0.2.0-beta.2"
+  version "0.2.0-beta.3"
 
   on_macos do
-    sha256 "787eb060bf1e6cf8042d4c5aa1f99d37c57d915ba2c3748a7cc003612ec0f019"
+    sha256 "ae7d7ecd0956c49fbe1dfb1f3b9d4ec5e5e0c057c2bf616127b00d5034adb519"
 
-    url "https://github.com/nathanaelluke/rspc/releases/download/v0.2.0-beta.2/rspc-#{version}-aarch64-apple-darwin.tar.gz"
+    url "https://github.com/nathanaelluke/rspc/releases/download/v0.2.0-beta.3/rspc-#{version}-aarch64-apple-darwin.tar.gz"
 
     depends_on arch: :arm64
     depends_on macos: :ventura
   end
   on_linux do
     on_arm do
-      sha256 "f9e9540c2a44054fdfa01186df7ddba0b81b6586e9d698f14ccb2983023024bc"
-      url "https://github.com/nathanaelluke/rspc/releases/download/v0.2.0-beta.2/rspc-#{version}-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "09f9d1294179bf1007e6eee9df42766e9bfefa22b200c94aa775a0b3ce5aad1a"
+      url "https://github.com/nathanaelluke/rspc/releases/download/v0.2.0-beta.3/rspc-#{version}-aarch64-unknown-linux-gnu.tar.gz"
     end
     on_intel do
-      sha256 "4db803743bade8f9858fcc8d17127de9156dba1b098155a3114c838096b7558b"
-      url "https://github.com/nathanaelluke/rspc/releases/download/v0.2.0-beta.2/rspc-#{version}-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e6f069b03d5c27e904680412681a293526eb353e4144faf83d0655b262459848"
+      url "https://github.com/nathanaelluke/rspc/releases/download/v0.2.0-beta.3/rspc-#{version}-x86_64-unknown-linux-gnu.tar.gz"
     end
   end
 
